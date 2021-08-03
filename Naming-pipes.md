@@ -1,4 +1,4 @@
-There are different ideas about how to make the correct naming of pipes easier for users:
+There are different ideas about how to make the correct naming of pipes easier for users. Because in the past we've sometimes referred to different ideas by similar names, I've tried to make a "canonical" list of the different variants that I'm aware of to ensure that we speak about the same ones, give or take. Here they are:
 
 1. When connecting a pipe to a component in the GUI, the GUI knows how the component expects its inputs to be named and names the pipe accordingly, automatically (variant 1).
 2. dck-files or ddck-files are generated automatically (either from a textual template or completely in Python like with the storage tank) for each TRNSYS unit based on the components and connections in the GUI JSON file. The pipe are specified by the user, saved in the JSON file and preserved when generating dck- or ddck-files.
